@@ -53,3 +53,14 @@ The section-wise pattern (Reasoning 50, Quantitative Aptitude 50, English 20, Ge
 | US Federal Reserve chair | Jerome Powell's term as chair ended in May 2026; the successor was not confirmed while writing |
 | Other 2026 index ranks | One compilation gave inconsistent ranks; only GII (38) and Gender Gap (131) are used |
 | Petrol excise cut date | Reported in the context of the May 2026 oil spike; exact date not confirmed |
+
+## Chapter 17 (past-year gap fill) and the past-year match
+
+- Adda247, RBI Grade B previous year question paper analysis, GA section, 2019–2024: adda247.com
+- EduTap, RBI Grade B 2026 Phase 1 General Awareness analysis and memory-based questions: edutap.in
+- The Booker Prizes, International Booker Prize 2026 winner announcement (19 May 2026): thebookerprizes.com
+- Press Information Bureau and the Office of the Registrar General, Census 2027 notification and outlay: pib.gov.in, censusindia.gov.in
+- Income Tax Department, Income-tax Act, 2025 FAQs (Form 130 in place of Form 16): incometaxindia.gov.in
+- RBI press release 64118, Statement on Developmental and Regulatory Policies (4 December 2026): rbi.org.in
+- RBI Weekly Statistical Supplement, foreign exchange reserves (week ended 27 November 2026): rbi.org.in
+- Static facts in Chapter 17 (savings scheme limits, presses and mints, payment systems, portals, Constitution articles, memorials, landmarks, IUCN categories, biodiversity hotspots, force nicknames, DIGIPIN, OPEC, Brexit, Chabahar) are standard reference facts from RBI, India Post (National Savings Institute), NPCI, the Constitution of India and the IUCN Red List. Points marked **Check** are not confirmed.

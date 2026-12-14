@@ -28,14 +28,15 @@ One-third of the marks for a question is deducted for a wrong answer. **Paper II
 
 ```
 ga-book/
-  00-preface.md ... 16-final-revision-one-liners.md   16 chapters (Markdown)
+  00-preface.md ... 17-past-year-gap-fill.md          17 chapters (Markdown)
   sources.md                                           sources and unconfirmed points
-  rbi-ga-book-2026.pdf                                 the whole book, 98 pages
+  rbi-ga-book-2026.pdf                                 the whole book, 118 pages
 papers/
   mock-test-01.md                    full Phase I mock, 170 Qs, answers and explanations
   mock-test-02.md                    second full mock, different question types
   ga-question-bank.md                150 GA MCQs in 10 topic sets
   descriptive-paper-ii-practice.md   essay topics, precis passages, model precis
+  past-year-match.md                 book vs RBI Grade B GA papers (2019-2026), score estimate
 scripts/
   build_pdf.sh, docx_to_pdf.py, reference.docx   rebuild the PDF from the Markdown
 ```
@@ -57,8 +58,12 @@ scripts/
 14. Banking regulation deep dive (NBFCs, KYC, FEMA, markets, committees)
 15. 2026 month-by-month timeline
 16. 300 final revision one-liners
+17. Past-year gap fill: static GK, banking basics and 2026 items that RBI asked in Grade B 2026 but Chapters 1–16 missed (40 practice MCQs)
 
 Most chapters end with quick revision bullets and practice MCQs.
+
+## Past-year match
+`papers/past-year-match.md` checks the book against RBI Grade B Phase 1 GA papers (2019–2024 topic mix and the 13 June 2026 paper). With Chapter 17, about 58 of the 77 recalled 2026 question topics are covered (up from 35). It also gives an honest estimate of the GA score you can expect.
 
 ## Coverage and accuracy
 - Current affairs cover mainly **June to early December 2026**, with earlier 2025-26 background. The last event covered is the **RBI MPC decision of 4 December 2026**.
